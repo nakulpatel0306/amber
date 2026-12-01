@@ -23,13 +23,15 @@ interface PlayerCardProps {
   onToggleSave: () => void;
   onToggleSelect?: () => void;
   onConnect?: () => void;
+  /** Set when the pair already has a coffee chat, which counts as connected. */
+  onMessage?: () => void;
 }
 
 export function PlayerCard({
   name, subtitle, archetype, overallScore, cultureScore, workStyleScore,
   traitScore, avatarUrl, isSaved = false,
   isSelected = false, showSelect = false, connectionStatus = 'accepted',
-  onDeepDive, onBrew, onToggleSave, onToggleSelect, onConnect,
+  onDeepDive, onBrew, onToggleSave, onToggleSelect, onConnect, onMessage,
 }: PlayerCardProps) {
   const initial = name.charAt(0).toUpperCase();
 
@@ -137,7 +139,11 @@ export function PlayerCard({
         <Button size="sm" variant="outline" className="flex-1 whitespace-nowrap" onClick={onDeepDive}>
           Deep dive
         </Button>
-        {connectionStatus === 'accepted' ? (
+        {onMessage ? (
+          <Button size="sm" className="flex-1 whitespace-nowrap" onClick={(e) => { e.stopPropagation(); onMessage(); }}>
+            Message
+          </Button>
+        ) : connectionStatus === 'accepted' ? (
           <Button size="sm" className="flex-1 whitespace-nowrap" onClick={(e) => { e.stopPropagation(); onBrew(); }}>
             Let's brew
           </Button>

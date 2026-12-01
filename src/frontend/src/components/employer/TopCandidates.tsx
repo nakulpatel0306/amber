@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Search, SlidersHorizontal, X, ChevronDown, Star, Check } from 'lucide-react';
+import { Avatar } from '../ui/Avatar';
 import { Button } from '../ui/Button';
 import { PageBanner } from '../ui/PageBanner';
 import { Facts } from '../ui/Facts';
@@ -707,12 +708,7 @@ export function TopCandidates() {
                             <span className="w-5 flex-shrink-0 text-right text-caption tabular-nums" style={{ color: 'var(--color-textMuted)' }}>
                               {i + 1}
                             </span>
-                            <span
-                              className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full text-sm font-medium"
-                              style={{ backgroundColor: 'var(--color-surfaceHover)', color: 'var(--color-textSecondary)' }}
-                            >
-                              {c.name.charAt(0).toUpperCase()}
-                            </span>
+                            <Avatar fallback={c.name} size="sm" className="h-9 w-9" />
                             <span className="min-w-0">
                               <span className="block truncate text-sm font-medium" style={{ color: 'var(--color-text)' }}>
                                 {c.name}

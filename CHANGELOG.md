@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- Ember gallery cards offer Message, not Connect, when you already have a coffee chat with that person, matching the deep dive.
+- Top candidates avatars are tinted by name instead of plain grey.
+
 ## [1.1.0] - 2026-11-26
 
 ### Added

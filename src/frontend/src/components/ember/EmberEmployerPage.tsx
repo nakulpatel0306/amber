@@ -462,6 +462,8 @@ export function EmberEmployerPage() {
                     onToggleSave={handleToggleSave}
                     onToggleSelect={handleToggleSelect}
                     onConnect={(c) => setConnectTarget(c)}
+                    chatIds={chatCandidateIds}
+                    onMessage={() => navigate('/app/employer/chats')}
                   />
                 </main>
 

@@ -424,6 +424,8 @@ export function EmberAgent() {
                     onBrew={(emp) => setBrewTarget(emp)}
                     onToggleSave={handleToggleSave}
                     onConnect={(emp) => setConnectTarget(emp)}
+                    chatIds={chatEmployerIds}
+                    onMessage={() => navigate('/app/chats')}
                   />
                 </main>
 

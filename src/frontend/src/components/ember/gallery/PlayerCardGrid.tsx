@@ -13,6 +13,9 @@ interface CandidateGridProps {
   onBrew: (employer: EmployerResult) => void;
   onToggleSave: (employer: EmployerResult) => void;
   onConnect?: (employer: EmployerResult) => void;
+  /** Ids you already have a coffee chat with; their cards offer Message instead of Connect. */
+  chatIds?: Set<string>;
+  onMessage?: () => void;
   isLoading?: boolean;
 }
 
@@ -28,6 +31,9 @@ interface EmployerGridProps {
   onToggleSave: (candidate: CandidateResult) => void;
   onToggleSelect?: (candidate: CandidateResult) => void;
   onConnect?: (candidate: CandidateResult) => void;
+  /** Ids you already have a coffee chat with; their cards offer Message instead of Connect. */
+  chatIds?: Set<string>;
+  onMessage?: () => void;
   isLoading?: boolean;
 }
 
@@ -68,7 +74,7 @@ export function PlayerCardGrid(props: PlayerCardGridProps) {
   }
 
   if (props.mode === 'candidate') {
-    const { employers, savedIds, getConnectionStatus, onDeepDive, onBrew, onToggleSave, onConnect } = props;
+    const { employers, savedIds, getConnectionStatus, onDeepDive, onBrew, onToggleSave, onConnect, chatIds, onMessage } = props;
 
     if (employers.length === 0) {
       return (
@@ -113,6 +119,7 @@ export function PlayerCardGrid(props: PlayerCardGridProps) {
                   onBrew={() => onBrew(employer)}
                   onToggleSave={() => onToggleSave(employer)}
                   onConnect={() => onConnect?.(employer)}
+                  onMessage={chatIds?.has(employer.employerId) ? onMessage : undefined}
                 />
               </motion.div>
             );
@@ -122,7 +129,7 @@ export function PlayerCardGrid(props: PlayerCardGridProps) {
   }
 
   // Employer mode
-  const { candidates, savedIds, selectedIds, showSelect, getConnectionStatus, onDeepDive, onBrew, onToggleSave, onToggleSelect, onConnect } = props;
+  const { candidates, savedIds, selectedIds, showSelect, getConnectionStatus, onDeepDive, onBrew, onToggleSave, onToggleSelect, onConnect, chatIds, onMessage } = props;
 
   if (candidates.length === 0) {
     return (
@@ -168,6 +175,7 @@ export function PlayerCardGrid(props: PlayerCardGridProps) {
                 onToggleSave={() => onToggleSave(candidate)}
                 onToggleSelect={() => onToggleSelect?.(candidate)}
                 onConnect={() => onConnect?.(candidate)}
+                onMessage={chatIds?.has(candidate.candidateId) ? onMessage : undefined}
               />
             </motion.div>
           );
