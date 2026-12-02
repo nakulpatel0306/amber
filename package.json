@@ -3,11 +3,11 @@
   "version": "1.1.0",
   "private": true,
   "description": "Amber - Culture-First Job Matching",
-  "author": "Nakul Patel, Arsh Patel and Neel",
+  "author": "Nakul Patel, Arsh Patel and Neel Patel",
   "contributors": [
     { "name": "Nakul Patel", "url": "https://github.com/nakulpatel0306" },
     { "name": "Arsh Patel", "url": "https://github.com/Arshpatel10" },
-    { "name": "Neel", "url": "https://github.com/neelp04" }
+    { "name": "Neel Patel", "url": "https://github.com/neelp04" }
   ],
   "license": "MIT",
   "homepage": "https://nakulpatel0306.github.io/amber/",

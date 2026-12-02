@@ -877,7 +877,7 @@ See the [README](./README.md#project-structure) for the current layout, the brow
 
 - **Nakul Patel** ([@nakulpatel0306](https://github.com/nakulpatel0306)) — Creator and lead engineer
 - **Arsh Patel** ([@Arshpatel10](https://github.com/Arshpatel10))
-- **Neel** ([@neelp04](https://github.com/neelp04))
+- **Neel Patel** ([@neelp04](https://github.com/neelp04))
 
 ---
 

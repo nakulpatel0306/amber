@@ -10,5 +10,5 @@ export const DEMO_LABEL = IS_DEMO ? 'Try the demo' : 'Open the app';
 export const TEAM = [
   { name: 'Nakul Patel', github: 'nakulpatel0306' },
   { name: 'Arsh Patel', github: 'Arshpatel10' },
-  { name: 'Neel', github: 'neelp04' },
+  { name: 'Neel Patel', github: 'neelp04' },
 ];

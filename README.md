@@ -170,7 +170,7 @@ The backend commands use `src/backend/venv` from step 3; the engine tests only n
 
 - [Nakul Patel](https://github.com/nakulpatel0306)
 - [Arsh Patel](https://github.com/Arshpatel10)
-- [Neel](https://github.com/neelp04)
+- [Neel Patel](https://github.com/neelp04)
 
 ## License
 
